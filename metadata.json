@@ -1,0 +1,9 @@
+{
+  "name": "fycoku.ai",
+  "description": "A mobile-first AI platform featuring Chat, Veo Video, Image Studio, and Live Audio conversational capabilities.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
